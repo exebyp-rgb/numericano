@@ -1119,5 +1119,655 @@
     "variants": [{"key": "default", "label": "Dry", "density_g_ml": 0.40}],
     "notes": "Dry quick oats are denser than dry rolled oats.",
     "sources": ["Typical grain density references."]
+  },
+  {
+    "slug": "rice-flour",
+    "name": "Rice flour",
+    "synonyms": ["white rice flour"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.67}],
+    "notes": "Finely milled white rice flour; gluten-free baking staple. Brown rice flour weighs about the same.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "coconut-flour",
+    "name": "Coconut flour",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.47}],
+    "notes": "Very absorbent and light; recipes use far less of it than wheat flour.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "oat-flour",
+    "name": "Oat flour",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.39}],
+    "notes": "Homemade oat flour from blended oats is fluffier and can weigh less.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "rye-flour",
+    "name": "Rye flour",
+    "synonyms": ["medium rye flour"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.45}],
+    "notes": "Medium rye; dark and pumpernickel rye flours are similar by weight.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "semolina",
+    "name": "Semolina",
+    "synonyms": ["semolina flour"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.69}],
+    "notes": "Coarse durum wheat; heavier per cup than all-purpose flour.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "tapioca-starch",
+    "name": "Tapioca starch",
+    "synonyms": ["tapioca flour"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.48}],
+    "notes": "Light, fine starch used for thickening and gluten-free blends.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "potato-starch",
+    "name": "Potato starch",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.64}],
+    "notes": "Much denser than tapioca starch - do not swap them cup for cup.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "arrowroot",
+    "name": "Arrowroot powder",
+    "synonyms": ["arrowroot starch"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.54}],
+    "notes": "Neutral-flavored thickener; use about the same weight as cornstarch.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "vital-wheat-gluten",
+    "name": "Vital wheat gluten",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.51}],
+    "notes": "Concentrated wheat protein used to strengthen bread dough.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "buckwheat-flour",
+    "name": "Buckwheat flour",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.51}],
+    "notes": "Gluten-free despite the name; earthy flavor.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "chickpea-flour",
+    "name": "Chickpea flour",
+    "synonyms": ["gram flour", "besan"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.39}],
+    "notes": "Sift before measuring; it clumps easily.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "self-rising-flour",
+    "name": "Self-rising flour",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.48}],
+    "notes": "Contains baking powder and salt; slightly lighter than all-purpose flour per cup.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "cream-of-tartar",
+    "name": "Cream of tartar",
+    "synonyms": ["potassium bitartrate"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.63}],
+    "notes": "Usually measured by the teaspoon to stabilize egg whites.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "matcha-powder",
+    "name": "Matcha powder",
+    "synonyms": ["green tea powder"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.41}],
+    "notes": "Very light powder; sift to avoid lumps.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "coconut-sugar",
+    "name": "Coconut sugar",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.63}],
+    "notes": "Coarser and lighter than granulated sugar by volume.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "turbinado-sugar",
+    "name": "Turbinado sugar",
+    "synonyms": ["raw sugar", "demerara"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.76}],
+    "notes": "Large crystals pack less tightly than granulated sugar.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "superfine-sugar",
+    "name": "Superfine sugar",
+    "synonyms": ["caster sugar", "baker's sugar"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.8}],
+    "notes": "Finer crystals pack slightly tighter than granulated sugar.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "shredded-coconut",
+    "name": "Shredded coconut",
+    "synonyms": ["sweetened coconut flakes"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.36}],
+    "notes": "Sweetened shredded coconut, lightly packed. Unsweetened desiccated is a little lighter.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "raisins",
+    "name": "Raisins",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.63}],
+    "notes": "Loosely packed; pressing them down adds weight quickly.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "dried-cranberries",
+    "name": "Dried cranberries",
+    "synonyms": ["craisins"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.48}],
+    "notes": "Sweetened dried cranberries, loosely packed.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "white-chocolate-chips",
+    "name": "White chocolate chips",
+    "synonyms": [],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.72}],
+    "notes": "Same weight per cup as standard semisweet chips.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "milk-powder",
+    "name": "Nonfat dry milk powder",
+    "synonyms": ["powdered milk"],
+    "category": "baking",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.59}],
+    "notes": "Instant milk powder; non-instant powder is denser.",
+    "sources": ["Published baking ingredient weight charts."]
+  },
+  {
+    "slug": "buttermilk",
+    "name": "Buttermilk",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.02}],
+    "notes": "Slightly denser than water; measure like milk.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "evaporated-milk",
+    "name": "Evaporated milk",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.07}],
+    "notes": "Concentrated milk; not the same as sweetened condensed milk.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "cottage-cheese",
+    "name": "Cottage cheese",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.96}],
+    "notes": "Small-curd, 4% fat. Large curd packs with more air.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "shredded-mozzarella",
+    "name": "Shredded mozzarella",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.47}],
+    "notes": "Loosely packed shreds; packing can add 20% or more.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "crumbled-feta",
+    "name": "Crumbled feta",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.63}],
+    "notes": "Loosely filled crumbles.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "almond-milk",
+    "name": "Almond milk",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.01}],
+    "notes": "Unsweetened almond milk; measure like water.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "oat-milk",
+    "name": "Oat milk",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.03}],
+    "notes": "Barista blends with added oil weigh about the same.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "coconut-milk",
+    "name": "Coconut milk (canned)",
+    "synonyms": [],
+    "category": "dairy",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.96}],
+    "notes": "Stir canned coconut milk well; the cream separates.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "ghee",
+    "name": "Ghee",
+    "synonyms": ["clarified butter"],
+    "category": "oils-fats",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.9}],
+    "notes": "Measured melted; ghee is lighter than solid butter because the water is removed.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "margarine",
+    "name": "Margarine",
+    "synonyms": [],
+    "category": "oils-fats",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.96}],
+    "notes": "Stick margarine weighs the same per cup as butter.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "lentils",
+    "name": "Lentils (dry)",
+    "synonyms": ["red lentils", "green lentils", "brown lentils"],
+    "category": "legumes",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.81}],
+    "notes": "Dry, uncooked lentils. One cup dry yields about 2.5 cups cooked.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "chickpeas-dry",
+    "name": "Chickpeas (dry)",
+    "synonyms": ["garbanzo beans"],
+    "category": "legumes",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.85}],
+    "notes": "Dry, uncooked chickpeas. They roughly triple in volume when cooked.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "black-beans-dry",
+    "name": "Black beans (dry)",
+    "synonyms": [],
+    "category": "legumes",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.82}],
+    "notes": "Dry, uncooked beans.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "millet",
+    "name": "Millet",
+    "synonyms": [],
+    "category": "grains",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.85}],
+    "notes": "Raw hulled millet.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "wild-rice",
+    "name": "Wild rice",
+    "synonyms": [],
+    "category": "grains",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.68}],
+    "notes": "Raw wild rice; long grains leave more air gaps.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "polenta",
+    "name": "Polenta",
+    "synonyms": ["coarse cornmeal", "corn grits"],
+    "category": "grains",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.68}],
+    "notes": "Coarse-ground dry polenta. Fine cornmeal is lighter per cup.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "elbow-macaroni",
+    "name": "Elbow macaroni (dry)",
+    "synonyms": ["macaroni"],
+    "category": "grains",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.44}],
+    "notes": "Dry pasta shapes trap air - weigh pasta when accuracy matters.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "cooked-white-rice",
+    "name": "Cooked white rice",
+    "synonyms": [],
+    "category": "grains",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.67}],
+    "notes": "Long-grain white rice, cooked and loosely fluffed.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "cooked-quinoa",
+    "name": "Cooked quinoa",
+    "synonyms": [],
+    "category": "grains",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.78}],
+    "notes": "Cooked and fluffed quinoa.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "cashews",
+    "name": "Cashews",
+    "synonyms": [],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.58}],
+    "notes": "Whole cashews; chopped cashews weigh more per cup.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "pistachios",
+    "name": "Pistachios (shelled)",
+    "synonyms": [],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.52}],
+    "notes": "Shelled kernels.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "hazelnuts",
+    "name": "Hazelnuts",
+    "synonyms": ["filberts"],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.57}],
+    "notes": "Whole hazelnuts.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "pumpkin-seeds",
+    "name": "Pumpkin seeds",
+    "synonyms": ["pepitas"],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.55}],
+    "notes": "Hulled pepitas.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "hemp-seeds",
+    "name": "Hemp seeds (hulled)",
+    "synonyms": ["hemp hearts"],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.68}],
+    "notes": "Hulled hemp hearts.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "almond-butter",
+    "name": "Almond butter",
+    "synonyms": [],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.08}],
+    "notes": "Stir natural almond butter before measuring.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "tahini",
+    "name": "Tahini",
+    "synonyms": ["sesame paste"],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.01}],
+    "notes": "Stir well; the oil separates and changes density.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "sliced-almonds",
+    "name": "Sliced almonds",
+    "synonyms": [],
+    "category": "nuts-seeds",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.39}],
+    "notes": "Thin slices hold a lot of air - much lighter than whole almonds.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "ground-ginger",
+    "name": "Ground ginger",
+    "synonyms": [],
+    "category": "spices",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.37}],
+    "notes": "Dried ground ginger, not fresh.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "ground-nutmeg",
+    "name": "Ground nutmeg",
+    "synonyms": [],
+    "category": "spices",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.45}],
+    "notes": "Freshly grated nutmeg is fluffier and lighter.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "ground-turmeric",
+    "name": "Ground turmeric",
+    "synonyms": [],
+    "category": "spices",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.61}],
+    "notes": "Dense, fine powder.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "dried-oregano",
+    "name": "Dried oregano",
+    "synonyms": [],
+    "category": "spices",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.2}],
+    "notes": "Leaf oregano; ground oregano is about twice as heavy.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "vanilla-extract",
+    "name": "Vanilla extract",
+    "synonyms": [],
+    "category": "spices",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.85}],
+    "notes": "Alcohol-based, so slightly lighter than water.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "minced-garlic",
+    "name": "Minced garlic",
+    "synonyms": ["garlic"],
+    "category": "spices",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.57}],
+    "notes": "Fresh minced garlic. One clove is roughly 1 teaspoon minced.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "mayonnaise",
+    "name": "Mayonnaise",
+    "synonyms": ["mayo"],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.93}],
+    "notes": "Full-fat mayonnaise; light mayo is slightly heavier.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "fish-sauce",
+    "name": "Fish sauce",
+    "synonyms": [],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.22}],
+    "notes": "Salty and dense - heavier than water.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "apple-cider-vinegar",
+    "name": "Apple cider vinegar",
+    "synonyms": ["ACV"],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.01}],
+    "notes": "Nearly the same density as water.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "lime-juice",
+    "name": "Lime juice",
+    "synonyms": [],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.02}],
+    "notes": "Fresh lime juice.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "balsamic-vinegar",
+    "name": "Balsamic vinegar",
+    "synonyms": [],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.08}],
+    "notes": "Sugars make it denser than other vinegars; reduced glaze is heavier still.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "tomato-paste",
+    "name": "Tomato paste",
+    "synonyms": [],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.11}],
+    "notes": "Thick concentrate; level spoons carefully.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "applesauce",
+    "name": "Applesauce",
+    "synonyms": [],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.03}],
+    "notes": "Unsweetened applesauce; a common oil and egg substitute in baking.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "pumpkin-puree",
+    "name": "Pumpkin puree",
+    "synonyms": ["canned pumpkin"],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.04}],
+    "notes": "Plain canned pumpkin, not pumpkin pie filling.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "mashed-banana",
+    "name": "Mashed banana",
+    "synonyms": [],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 0.95}],
+    "notes": "About 2-3 medium ripe bananas make one cup mashed.",
+    "sources": ["USDA FoodData Central household measures."]
+  },
+  {
+    "slug": "jam",
+    "name": "Jam",
+    "synonyms": ["jelly", "preserves"],
+    "category": "liquids",
+    "defaultVariant": "default",
+    "variants": [{"key": "default", "label": "Standard", "density_g_ml": 1.35}],
+    "notes": "Fruit jam or preserves; much denser than water because of sugar.",
+    "sources": ["USDA FoodData Central household measures."]
   }
 ]

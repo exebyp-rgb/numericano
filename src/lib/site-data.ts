@@ -1,3 +1,5 @@
+import { guidesDec2026, chartsDec2026, guideByIngredientDec2026 } from "./guides-2026-12";
+
 export type Guide = {
   slug: string;
   title: string;
@@ -268,6 +270,7 @@ export const guides: Guide[] = [
     ],
     related: ["how-to-measure-flour-correctly", "packed-vs-loose-brown-sugar", "cup-vs-ml-us-vs-metric"],
   },
+  ...guidesDec2026,
 ];
 
 export const guideSlugs = guides.map((guide) => guide.slug);
@@ -293,6 +296,7 @@ export const chartSlugs = [
   "cornstarch-conversion-chart",
   "chocolate-chips-conversion-chart",
   "quinoa-conversion-chart",
+  ...Object.values(chartsDec2026),
 ];
 
 export const chartByIngredient: Record<string, string> = {
@@ -316,9 +320,11 @@ export const chartByIngredient: Record<string, string> = {
   "cornstarch": "cornstarch-conversion-chart",
   "chocolate-chips": "chocolate-chips-conversion-chart",
   "quinoa": "quinoa-conversion-chart",
+  ...chartsDec2026,
 };
 
 export const guideByIngredient: Record<string, string> = {
+  ...guideByIngredientDec2026,
   "all-purpose-flour": "how-to-measure-flour-correctly",
   "bread-flour": "why-sifting-changes-flour-weight",
   "cake-flour": "why-sifting-changes-flour-weight",
@@ -360,7 +366,8 @@ export const categoryGuides: Record<string, string[]> = {
   grains: ["why-density-matters-in-cooking", "common-cooking-measurement-mistakes"],
   "nuts-seeds": ["why-density-matters-in-cooking", "common-cooking-measurement-mistakes"],
   liquids: ["cup-vs-ml-us-vs-metric", "why-density-matters-in-cooking"],
-  spices: ["common-cooking-measurement-mistakes", "why-density-matters-in-cooking"],
+  spices: ["spices-teaspoons-to-grams", "common-cooking-measurement-mistakes"],
+  legumes: ["dry-vs-cooked-grains-and-beans", "why-density-matters-in-cooking"],
 };
 
 export const variantSlugsByBase: Record<string, string[]> = {
